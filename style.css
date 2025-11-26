@@ -1,0 +1,113 @@
+/* Basic reset and variables */
+:root{
+  --max-width:1100px;
+  --accent:#2b7a78;
+  --muted:#6b7280;
+  --bg:#f7f8fb;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;color:#111;background:var(--bg)}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{background:white;box-shadow:0 1px 6px rgba(15,20,25,0.06);position:sticky;top:0;z-index:20}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:700;color:var(--accent);font-size:1.25rem}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px}
+.main-nav a{color:#111;text-decoration:none;font-weight:600}
+
+/* Hero */
+.hero{position:relative;display:flex;align-items:center;min-height:52vh;background-image:url('https://images.unsplash.com/photo-1560184897-e4f1c6c7c9f4?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center;color:white}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.25),rgba(0,0,0,0.45))}
+.hero-content{position:relative;padding:60px 20px}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0.65}
+.hero h1{font-size:2.2rem;margin:0 0 8px}
+.tagline{margin:0 0 18px;color:rgba(255,255,255,0.9)}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--accent);color:white;font-weight:700}
+
+/* About */
+.about{padding:48px 0}
+.about-inner{display:flex;gap:28px;align-items:center}
+.about-image img{width:420px;max-width:40vw;border-radius:10px;display:block}
+.about-text h2{margin-top:0}
+
+/* Properties */
+.properties{padding:48px 0}
+.tabs{display:flex;gap:10px;margin:12px 0 22px}
+.tab-btn{padding:8px 14px;border-radius:8px;border:1px solid transparent;background:white;cursor:pointer}
+.tab-btn.active{background:var(--accent);color:white;border-color:rgba(0,0,0,0.06)}
+.property-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.property-card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(16,24,40,0.06);display:flex;flex-direction:column}
+.property-card img{width:100%;height:160px;object-fit:cover}
+.property-card h3{margin:12px 12px 6px;font-size:1.05rem}
+.property-card p{margin:0 12px 14px;color:var(--muted);font-size:0.95rem}
+.hidden{display:none}
+
+/* Contact */
+.contact{padding:48px 0}
+.contact form{background:white;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.04);max-width:720px}
+.form-row{display:flex;flex-direction:column;margin-bottom:12px}
+.form-row label{font-weight:600;margin-bottom:6px}
+.form-row input,.form-row textarea{padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+
+/* Footer */
+.site-footer{padding:18px 0;text-align:center;color:var(--muted);font-size:0.95rem}
+
+/* Responsive */
+@media (max-width:600px){
+  .about-inner{flex-direction:column}
+  .about-image img{max-width:100%;width:100%}
+  .hero h1{font-size:1.6rem}
+}
+
+/* Mobile specific adjustments for <= 600px */
+@media (max-width:600px){
+  /* Slight font-size optimization for small screens */
+  html{font-size:15px}
+
+  /* Header: show burger, hide desktop nav by default */
+  .header-inner{gap:12px}
+  .burger{display:inline-flex;align-items:center;justify-content:center;width:44px;height:40px;border-radius:8px;border:1px solid transparent;background:white;cursor:pointer}
+  .burger-lines{display:block;width:22px;height:2px;background:#111;position:relative}
+  .burger-lines::before,.burger-lines::after{content:'';position:absolute;left:0;width:22px;height:2px;background:#111}
+  .burger-lines::before{top:-7px}
+  .burger-lines::after{top:7px}
+
+  .main-nav{display:none;position:fixed;top:64px;right:12px;left:12px;background:white;border-radius:10px;padding:14px;box-shadow:0 12px 30px rgba(2,6,23,0.12)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:12px}
+
+  /* Ensure header remains compact */
+  .site-header{padding:8px 0}
+
+  /* Hero adjustments */
+  .hero{min-height:40vh;background-position:center right}
+  .hero-content{padding:28px 12px}
+  .hero h1{font-size:1.4rem}
+  .tagline{font-size:0.95rem}
+
+  /* About and properties stack vertically */
+  .about-inner{flex-direction:column}
+  .about-image img{width:100%;max-width:100%}
+
+  .properties{padding:28px 12px}
+  .tabs{flex-wrap:wrap}
+  .tab-btn{flex:1 1 auto}
+
+  /* Make property cards single column full-width */
+  .property-list{grid-template-columns:1fr}
+  .property-card img{height:180px}
+
+  /* Contact form adjustments */
+  .contact form{padding:14px}
+
+  /* Keep footer compact */
+  .site-footer{padding:12px 8px}
+}
+
+/* Hide burger by default on wider screens only */
+@media (min-width:601px){
+  .burger{display:none;border:0;background:transparent}
+}
+

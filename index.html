@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Real Estate Co — Find Your Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">RealEstateCo</div>
+      <!-- Hamburger button (hidden on desktop, shown on small screens) -->
+      <button class="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">
+        <span class="burger-lines"></span>
+      </button>
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <!-- Background video (local file). Path relative to this HTML file -->
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="Videos/realestate.mp4.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Find Your Dream Home</h1>
+        <p class="tagline">Comfortable living in prime locations — handpicked for you.</p>
+        <a class="btn primary" href="#properties">Browse Properties</a>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <div class="about-inner">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1000&q=80" alt="About our real estate services">
+        </div>
+        <div class="about-text">
+          <h2>About RealEstateCo</h2>
+          <p>We connect buyers with quality homes across prime neighborhoods. Our listings are curated to match a range of budgets and lifestyles, from cozy 1 BHK apartments to spacious 3 BHK family homes.</p>
+          <p>Trusted local agents, transparent pricing, and a smooth buying experience — that’s our promise.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="properties" class="properties container">
+      <h2>Our Properties</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-cat="1bhk">1 BHK</button>
+        <button class="tab-btn" data-cat="2bhk">2 BHK</button>
+        <button class="tab-btn" data-cat="3bhk">3 BHK</button>
+      </div>
+
+      <!-- 1 BHK -->
+      <div class="property-list" data-cat="1bhk">
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80" alt="Cozy 1 BHK">
+          <h3>Sunny Studio</h3>
+          <p>Bright, compact 1 BHK in a secure building near transit and shops.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Modern 1 BHK">
+          <h3>Urban One</h3>
+          <p>Modern finishes, open-plan living, steps from cafes and parks.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=800&q=80" alt="Compact 1 BHK">
+          <h3>Cozy Corner</h3>
+          <p>Quiet 1 BHK unit with optimized storage and natural light.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80" alt="Renovated 1 BHK">
+          <h3>Renovated Retreat</h3>
+          <p>Recently renovated apartment with efficient layout and balcony.</p>
+        </div>
+      </div>
+
+      <!-- 2 BHK -->
+      <div class="property-list hidden" data-cat="2bhk">
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Spacious 2 BHK">
+          <h3>Family Flat</h3>
+          <p>Two-bedroom apartment with a large living area and balcony.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80" alt="Bright 2 BHK">
+          <h3>Breeze Residence</h3>
+          <p>Well-lit 2 BHK near schools and green spaces.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1505691723518-36a65cec63a4?auto=format&fit=crop&w=800&q=80" alt="Contemporary 2 BHK">
+          <h3>Parkside Two</h3>
+          <p>Contemporary design, short walk to parks and transit.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80" alt="High-floor 2 BHK">
+          <h3>Skyline Two</h3>
+          <p>High-floor unit with city views and premium amenities.</p>
+        </div>
+      </div>
+
+      <!-- 3 BHK -->
+      <div class="property-list hidden" data-cat="3bhk">
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=800&q=80" alt="Elegant 3 BHK">
+          <h3>Family Haven</h3>
+          <p>Spacious 3 BHK with separate dining and modern kitchen.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80" alt="Luxury 3 BHK">
+          <h3>Grand Residence</h3>
+          <p>Luxury finishes, generous bedrooms, and private terrace.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80" alt="Comfortable 3 BHK">
+          <h3>Comfort Court</h3>
+          <p>Well-planned 3 BHK with family-friendly layout.</p>
+        </div>
+        <div class="property-card">
+          <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80" alt="Spacious 3 BHK">
+          <h3>Heritage Home</h3>
+          <p>Classic design with modern upgrades and ample storage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="form-row">
+          <button class="btn primary" type="submit">Submit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> RealEstateCo — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
